@@ -1,0 +1,85 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tambah kamera",
+        "description": "Dapatkan token API anda daripada {dashboard_url}. Menjalankan SDK hos sendiri? Biarkan token kosong dan aktifkan SDK tempatan.",
+        "data": {
+          "camera_entity": "Kamera",
+          "api_token": "Token API",
+          "use_local_sdk": "Gunakan SDK Plate Recognizer tempatan",
+          "sdk_url": "Alamat SDK tempatan"
+        }
+      },
+      "reconfigure": {
+        "title": "Konfigurasi semula Plate Recognizer",
+        "description": "Kemas kini token API atau alamat SDK tempatan anda.",
+        "data": {
+          "api_token": "Token API",
+          "use_local_sdk": "Gunakan SDK Plate Recognizer tempatan",
+          "sdk_url": "Alamat SDK tempatan"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sahkan semula dengan Plate Recognizer",
+        "description": "Token API anda tidak lagi sah. Masukkan token API baharu daripada {dashboard_url}.",
+        "data": {
+          "api_token": "Token API",
+          "use_local_sdk": "Gunakan SDK Plate Recognizer tempatan",
+          "sdk_url": "Alamat SDK tempatan"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Token API telah ditolak.",
+      "cannot_connect": "Tidak dapat menghubungi Plate Recognizer. Semak token atau alamat SDK."
+    },
+    "abort": {
+      "already_configured": "Kamera ini telah pun disediakan.",
+      "reconfigure_successful": "Konfigurasi semula berjaya.",
+      "reauth_successful": "Pengesahan semula berjaya."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Pilihan imbasan",
+        "data": {
+          "countries": "Petunjuk negara (kod dipisahkan koma, cth. my, sg)",
+          "watchlist": "Plat senarai pantau (dipisahkan koma)",
+          "plate_in_vehicle_only": "Abaikan plat yang tiada pada kenderaan",
+          "match_country_format": "Hanya terima plat dalam format negara yang dinyatakan",
+          "vehicle_details": "Sertakan jenama, model dan warna (pelan berbayar)",
+          "snapshot_dir": "Folder untuk bingkai yang disimpan, cth. /media/platerecognizer (kosongkan untuk matikan)",
+          "snapshot_keep_history": "Simpan salinan bercap masa bagi setiap bingkai yang mempunyai plat",
+          "snapshot_every_scan": "Simpan bingkai terakhir walaupun tiada plat ditemui"
+        }
+      }
+    },
+    "error": {
+      "snapshot_dir_not_absolute": "Gunakan laluan penuh, seperti /media/platerecognizer.",
+      "snapshot_dir_public": "Folder di bawah /config/www adalah awam di /local/ tanpa log masuk. Pilih folder lain, seperti /media/platerecognizer.",
+      "snapshot_dir_not_allowed": "Home Assistant tidak membenarkan penulisan ke folder ini. Gunakan folder media atau tambahkannya ke allowlist_external_dirs."
+    }
+  },
+  "entity": {
+    "button": {
+      "scan": {
+        "name": "Imbas"
+      }
+    },
+    "image": {
+      "last_frame": {
+        "name": "Bingkai terakhir"
+      }
+    },
+    "sensor": {
+      "last_plate": {
+        "name": "Plat terakhir"
+      },
+      "remaining_calls": {
+        "name": "Baki panggilan"
+      }
+    }
+  }
+}
