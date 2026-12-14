@@ -182,6 +182,12 @@ Common codes: `my` (Malaysia), `sg` (Singapore), `gb` (UK), `au` (Australia), `u
 
 ---
 
+## 🗑️ Removal
+
+1. Go to **Settings > Devices & services**, select **Plate Recognizer**, open the three-dot menu on the entry, and click **Delete**.
+2. Open **HACS** (or **Settings > Marketplace** on HA 2026.11+), find **Plate Recognizer**, and select **Remove**.
+3. Restart Home Assistant.
+
 ## Credits
 
 - Plate Recognizer API: [platerecognizer.com](https://platerecognizer.com/)

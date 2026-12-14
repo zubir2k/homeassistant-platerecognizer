@@ -30,6 +30,8 @@ async def async_setup_entry(
 class LastPlateSensor(PlateRecognizerEntity, SensorEntity):
     """Best plate from the latest scan; every read is in the attributes."""
 
+    _unrecorded_attributes = frozenset({"reads", "watchlist"})
+
     @property
     def native_value(self) -> str | None:
         reads = self.scanner.result.reads
