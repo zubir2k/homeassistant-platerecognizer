@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="83" height="20" role="img" aria-label="Stars: 4">
-  <title>Stars: 4</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="83" height="20" role="img" aria-label="Stars: 5">
+  <title>Stars: 5</title>
   <linearGradient id="a" x2="0" y2="100%">
     <stop offset="0" stop-color="#fcfcfc" stop-opacity="0"/>
     <stop offset="1" stop-opacity=".1"/>
@@ -17,7 +17,7 @@
   <g fill="#333" text-anchor="middle" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" text-rendering="geometricPrecision" font-weight="700" font-size="110">
     <text aria-hidden="true" x="355" y="150" fill="#fff" transform="scale(.1)" textLength="270">Stars</text>
     <text x="355" y="140" transform="scale(.1)" textLength="270">Stars</text>
-    <text aria-hidden="true" x="710" y="150" fill="#fff" transform="scale(.1)" textLength="120">4</text>
-    <text x="710" y="140" transform="scale(.1)" textLength="120">4</text>
+    <text aria-hidden="true" x="710" y="150" fill="#fff" transform="scale(.1)" textLength="120">5</text>
+    <text x="710" y="140" transform="scale(.1)" textLength="120">5</text>
   </g>
 </svg>

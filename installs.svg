@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="20" role="img" aria-label="Download Count: 332 installs">
-  <title>Download Count: 332 installs</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="20" role="img" aria-label="Download Count: 335 installs">
+  <title>Download Count: 335 installs</title>
   <linearGradient id="s" x2="0" y2="100%">
     <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
     <stop offset="1" stop-opacity=".1"/>
@@ -18,7 +18,7 @@
   <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
     <text aria-hidden="true" x="680" y="150" fill="#010101" fill-opacity=".3" transform="scale(.1)" textLength="900">Download Count</text>
     <text x="680" y="140" transform="scale(.1)" fill="#fff" textLength="900">Download Count</text>
-    <text aria-hidden="true" x="1600" y="150" fill="#010101" fill-opacity=".3" transform="scale(.1)" textLength="680">332 installs</text>
-    <text x="1600" y="140" transform="scale(.1)" fill="#fff" textLength="680">332 installs</text>
+    <text aria-hidden="true" x="1600" y="150" fill="#010101" fill-opacity=".3" transform="scale(.1)" textLength="680">335 installs</text>
+    <text x="1600" y="140" transform="scale(.1)" fill="#fff" textLength="680">335 installs</text>
   </g>
 </svg>
