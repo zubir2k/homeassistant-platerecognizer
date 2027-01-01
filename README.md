@@ -193,6 +193,16 @@ Common codes: `my` (Malaysia), `sg` (Singapore), `gb` (UK), `au` (Australia), `u
 - Plate Recognizer API: [platerecognizer.com](https://platerecognizer.com/)
 - Thanks to [@robmarkcole](https://github.com/robmarkcole/HASS-plate-recognizer) for the original YAML integration that inspired this one
 
+## 📢 Join us
+
+<a href="https://home-assistant.my">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://home-assistant.my/badge/ha-malaysia-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://home-assistant.my/badge/ha-malaysia.png">
+    <img alt="Home Assistant Malaysia" src="https://home-assistant.my/badge/ha-malaysia.png" width="240">
+  </picture>
+</a>
+
 ---
 
 ## License
