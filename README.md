@@ -195,11 +195,14 @@ Common codes: `my` (Malaysia), `sg` (Singapore), `gb` (UK), `au` (Australia), `u
 
 ## 📢 Join us
 
-<a href="https://home-assistant.my">
+<a href="https://home-assistant.my/projects.html">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://home-assistant.my/badge/ha-malaysia-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://home-assistant.my/badge/ha-malaysia.png">
-    <img alt="Home Assistant Malaysia" src="https://home-assistant.my/badge/ha-malaysia.png" width="240">
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://home-assistant.my/badge/ha-malaysia-dark.png">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://home-assistant.my/badge/ha-malaysia.png">
+    <img alt="Home Assistant Malaysia"
+      src="https://home-assistant.my/badge/ha-malaysia.png" width="220">
   </picture>
 </a>
 
